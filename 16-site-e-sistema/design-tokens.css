@@ -1,0 +1,8 @@
+@import url("./fontes/fontes.css");
+:root {
+  --sos-telha: #A42537; --sos-grafite: #211F1E; --sos-cal: #F6F1E9;
+  --sos-areia: #E6DBCE; --sos-cinza: #57504A; --sos-branco: #FFFFFF;
+  --sos-font: "Instrument Sans", Arial, sans-serif;
+  --sos-grade: 8px; --sos-margem: 24px; --sos-conteudo: 1200px;
+}
+@media (min-width: 960px) { :root { --sos-margem: 64px; } }

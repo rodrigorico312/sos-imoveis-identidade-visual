@@ -1,0 +1,583 @@
+[
+  {
+    "fonte": "07-imobiliaria/venda/imovel-a-venda-feed.svg",
+    "titulo": "À venda | Modelo de anúncio",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Feed e divulgação imobiliária",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Trocar foto e preencher preço, metragem, condições, código, contato e identificação aplicável.",
+    "arquivo": "07-imobiliaria/venda/imovel-a-venda-feed.png"
+  },
+  {
+    "fonte": "07-imobiliaria/locacao/imovel-para-alugar-feed.svg",
+    "titulo": "Para alugar | Modelo de anúncio",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Feed e divulgação imobiliária",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Trocar foto e preencher preço, metragem, condições, código, contato e identificação aplicável.",
+    "arquivo": "07-imobiliaria/locacao/imovel-para-alugar-feed.png"
+  },
+  {
+    "fonte": "07-imobiliaria/carrossel/01-abertura.svg",
+    "titulo": "Carrossel | Conheça o imóvel",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Carrossel imobiliário de 3 peças",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Pode duplicar o quadro de ambientes. Confirmar ordem, legenda, direitos e identificação.",
+    "arquivo": "07-imobiliaria/carrossel/01-abertura.png"
+  },
+  {
+    "fonte": "07-imobiliaria/carrossel/02-ambiente.svg",
+    "titulo": "Carrossel | Veja os ambientes",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Carrossel imobiliário de 3 peças",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Pode duplicar o quadro de ambientes. Confirmar ordem, legenda, direitos e identificação.",
+    "arquivo": "07-imobiliaria/carrossel/02-ambiente.png"
+  },
+  {
+    "fonte": "07-imobiliaria/carrossel/03-detalhes-e-contato.svg",
+    "titulo": "Carrossel | Solicite informações",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Carrossel imobiliário de 3 peças",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Pode duplicar o quadro de ambientes. Confirmar ordem, legenda, direitos e identificação.",
+    "arquivo": "07-imobiliaria/carrossel/03-detalhes-e-contato.png"
+  },
+  {
+    "fonte": "07-imobiliaria/stories/imovel-story.svg",
+    "titulo": "Story orgânico e Status | Imobiliária",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "Story orgânico e Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "07-imobiliaria/stories/imovel-story.png"
+  },
+  {
+    "fonte": "07-imobiliaria/stories/imovel-capa-video.svg",
+    "titulo": "Capa de vídeo vertical | Imobiliária",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "Capa de vídeo vertical",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "07-imobiliaria/stories/imovel-capa-video.png"
+  },
+  {
+    "fonte": "11-redes-sociais/whatsapp/status-imobiliaria.svg",
+    "titulo": "WhatsApp Status | Imobiliária",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "WhatsApp Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/whatsapp/status-imobiliaria.png"
+  },
+  {
+    "fonte": "11-redes-sociais/whatsapp/status-reformas.svg",
+    "titulo": "WhatsApp Status | Reformas",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "WhatsApp Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/whatsapp/status-reformas.png"
+  },
+  {
+    "fonte": "11-redes-sociais/whatsapp/status-manutencao.svg",
+    "titulo": "WhatsApp Status | Manutenção",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "WhatsApp Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/whatsapp/status-manutencao.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/reformas-story.svg",
+    "titulo": "Story orgânico e Status | Reformas",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "Story orgânico e Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/instagram/reformas-story.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/manutencao-story.svg",
+    "titulo": "Story orgânico e Status | Manutenção",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "Story orgânico e Status",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/instagram/manutencao-story.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/servicos-capa-video.svg",
+    "titulo": "Capa de vídeo vertical | Reformas",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo demonstrativo",
+    "uso": "Capa de vídeo vertical",
+    "fundos": "Fundo incorporado",
+    "observacoes": "9:16. Conferir recortes da conta, controles no vídeo e prévia em celular antes do envio.",
+    "arquivo": "11-redes-sociais/instagram/servicos-capa-video.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/post-reformas.svg",
+    "titulo": "Reformas | Publicação",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Reformas | Publicação",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Substituir a imagem em peças de serviço realizado e conferir o escopo.",
+    "arquivo": "11-redes-sociais/instagram/post-reformas.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/post-manutencao.svg",
+    "titulo": "Manutenção | Publicação",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo demonstrativo",
+    "uso": "Manutenção | Publicação",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Substituir a imagem em peças de serviço realizado e conferir o escopo.",
+    "arquivo": "11-redes-sociais/instagram/post-manutencao.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/post-apresentacao-identidade.svg",
+    "titulo": "Apresentação da marca",
+    "largura": 1080,
+    "altura": 1350,
+    "status": "modelo",
+    "uso": "Publicação de lançamento após aprovação",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Remover a indicação de modelo quando a marca e a peça forem aprovadas.",
+    "arquivo": "11-redes-sociais/instagram/post-apresentacao-identidade.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/destaques/venda.svg",
+    "titulo": "Destaque | venda",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo",
+    "uso": "Capa de Destaque",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Centralizar a seleção sobre o ícone e conferir o corte circular no aplicativo.",
+    "arquivo": "11-redes-sociais/instagram/destaques/venda.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/destaques/aluguel.svg",
+    "titulo": "Destaque | aluguel",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo",
+    "uso": "Capa de Destaque",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Centralizar a seleção sobre o ícone e conferir o corte circular no aplicativo.",
+    "arquivo": "11-redes-sociais/instagram/destaques/aluguel.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/destaques/reformas.svg",
+    "titulo": "Destaque | reformas",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo",
+    "uso": "Capa de Destaque",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Centralizar a seleção sobre o ícone e conferir o corte circular no aplicativo.",
+    "arquivo": "11-redes-sociais/instagram/destaques/reformas.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/destaques/manutencao.svg",
+    "titulo": "Destaque | manutencao",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo",
+    "uso": "Capa de Destaque",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Centralizar a seleção sobre o ícone e conferir o corte circular no aplicativo.",
+    "arquivo": "11-redes-sociais/instagram/destaques/manutencao.png"
+  },
+  {
+    "fonte": "11-redes-sociais/instagram/destaques/contato.svg",
+    "titulo": "Destaque | contato",
+    "largura": 1080,
+    "altura": 1920,
+    "status": "modelo",
+    "uso": "Capa de Destaque",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Centralizar a seleção sobre o ícone e conferir o corte circular no aplicativo.",
+    "arquivo": "11-redes-sociais/instagram/destaques/contato.png"
+  },
+  {
+    "fonte": "11-redes-sociais/facebook/capa-pagina-851x315.svg",
+    "titulo": "Capa de Página Facebook",
+    "largura": 851,
+    "altura": 315,
+    "status": "modelo",
+    "uso": "Capa de Página Facebook",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Arte para Página, com conteúdo à direita do avatar. Testar recorte na conta e no dispositivo antes de salvar.",
+    "arquivo": "11-redes-sociais/facebook/capa-pagina-851x315.jpg"
+  },
+  {
+    "fonte": "16-site-e-sistema/social/compartilhamento-1200x630.svg",
+    "titulo": "Imagem de compartilhamento",
+    "largura": 1200,
+    "altura": 630,
+    "status": "modelo",
+    "uso": "Imagem de compartilhamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Open Graph. Usar URL HTTPS pública no futuro e trocar a foto ilustrativa por uma foto autorizada se houver.",
+    "arquivo": "16-site-e-sistema/social/compartilhamento-1200x630.jpg"
+  },
+  {
+    "fonte": "07-imobiliaria/placas/placa-vende-se-600x400mm.svg",
+    "titulo": "Placa | Vende-Se",
+    "largura": 1200,
+    "altura": 800,
+    "status": "arte-base",
+    "uso": "Placa | Vende-Se",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Escala nominal 1:1. Inserir contato e identificação aplicável. Confirmar substrato, fixação, sangria e distância de leitura.",
+    "mm": [
+      600,
+      400
+    ],
+    "arquivo": "07-imobiliaria/placas/placa-vende-se-600x400mm.pdf"
+  },
+  {
+    "fonte": "07-imobiliaria/placas/placa-aluga-se-600x400mm.svg",
+    "titulo": "Placa | Aluga-Se",
+    "largura": 1200,
+    "altura": 800,
+    "status": "arte-base",
+    "uso": "Placa | Aluga-Se",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Escala nominal 1:1. Inserir contato e identificação aplicável. Confirmar substrato, fixação, sangria e distância de leitura.",
+    "mm": [
+      600,
+      400
+    ],
+    "arquivo": "07-imobiliaria/placas/placa-aluga-se-600x400mm.pdf"
+  },
+  {
+    "fonte": "12-uniformes/camiseta-frente-negativa.svg",
+    "titulo": "Camiseta | peito esquerdo",
+    "largura": 279,
+    "altura": 49,
+    "status": "arte-base",
+    "uso": "Camiseta | peito esquerdo",
+    "fundos": "Transparente, fundo escuro",
+    "observacoes": "Tecido escuro. Serigrafia clara. Confirmar prova antes de produzir.",
+    "mm": [
+      85,
+      14.93
+    ],
+    "arquivo": "12-uniformes/camiseta-frente-negativa.pdf"
+  },
+  {
+    "fonte": "12-uniformes/polo-peito-mono.svg",
+    "titulo": "Polo | peito esquerdo",
+    "largura": 84,
+    "altura": 82,
+    "status": "arte-base",
+    "uso": "Polo | peito esquerdo",
+    "fundos": "Transparente, fundo claro",
+    "observacoes": "Tecido claro. Bordado de uma cor. Confirmar prova antes de produzir.",
+    "mm": [
+      34,
+      33.19
+    ],
+    "arquivo": "12-uniformes/polo-peito-mono.pdf"
+  },
+  {
+    "fonte": "12-uniformes/uniforme-tecnico-costas.svg",
+    "titulo": "Uniforme de trabalho | costas",
+    "largura": 279,
+    "altura": 49,
+    "status": "arte-base",
+    "uso": "Uniforme de trabalho | costas",
+    "fundos": "Transparente, fundo escuro",
+    "observacoes": "Tecido escuro. A frente identifica a pessoa, quando aplicável. Confirmar prova antes de produzir.",
+    "mm": [
+      240,
+      42.15
+    ],
+    "arquivo": "12-uniformes/uniforme-tecnico-costas.pdf"
+  },
+  {
+    "fonte": "12-uniformes/bone-bordado-mono.svg",
+    "titulo": "Boné | bordado frontal",
+    "largura": 84,
+    "altura": 82,
+    "status": "arte-base",
+    "uso": "Boné | bordado frontal",
+    "fundos": "Transparente, fundo claro",
+    "observacoes": "Tecido claro. Conferir curvatura e gabarito. Confirmar prova antes de produzir.",
+    "mm": [
+      42,
+      41.0
+    ],
+    "arquivo": "12-uniformes/bone-bordado-mono.pdf"
+  },
+  {
+    "fonte": "13-veiculos/letreiro-porta-base.svg",
+    "titulo": "Veículo | assinatura para porta",
+    "largura": 279,
+    "altura": 49,
+    "status": "arte-base",
+    "uso": "Veículo | assinatura para porta",
+    "fundos": "Transparente, fundo claro",
+    "observacoes": "Largura inicial. Medir painéis, vincos e folgas no veículo. Confirmar prova antes de produzir.",
+    "mm": [
+      500,
+      87.81
+    ],
+    "arquivo": "13-veiculos/letreiro-porta-base.pdf"
+  },
+  {
+    "fonte": "14-fachada-e-sinalizacao/assinatura-fachada-base.svg",
+    "titulo": "Fachada | assinatura para letreiro",
+    "largura": 279,
+    "altura": 49,
+    "status": "arte-base",
+    "uso": "Fachada | assinatura para letreiro",
+    "fundos": "Transparente, fundo escuro",
+    "observacoes": "Largura de referência. Confirmar área, leitura e fixação. Confirmar prova antes de produzir.",
+    "mm": [
+      1400,
+      245.88
+    ],
+    "arquivo": "14-fachada-e-sinalizacao/assinatura-fachada-base.pdf"
+  },
+  {
+    "fonte": "15-brindes/caneta-uma-tinta.svg",
+    "titulo": "Caneta | arte de uma tinta",
+    "largura": 279,
+    "altura": 49,
+    "status": "arte-base",
+    "uso": "Caneta | arte de uma tinta",
+    "fundos": "Transparente, fundo claro",
+    "observacoes": "Largura inicial. Ajustar gravação à área do corpo da caneta. Confirmar prova antes de produzir.",
+    "mm": [
+      38,
+      6.67
+    ],
+    "arquivo": "15-brindes/caneta-uma-tinta.pdf"
+  },
+  {
+    "fonte": "12-uniformes/cracha-54x86mm.svg",
+    "titulo": "Crachá | frente",
+    "largura": 540,
+    "altura": 860,
+    "status": "arte-base",
+    "uso": "Crachá | frente",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Preencher nome, função e foto autorizados. Alinhar furo ou suporte com fornecedor.",
+    "mm": [
+      54,
+      86
+    ],
+    "arquivo": "12-uniformes/cracha-54x86mm.pdf"
+  },
+  {
+    "fonte": "14-fachada-e-sinalizacao/placa-institucional-600x400mm.svg",
+    "titulo": "Placa institucional",
+    "largura": 1200,
+    "altura": 800,
+    "status": "arte-base",
+    "uso": "Placa institucional",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Assinatura e atendimento em blocos separados. Confirmar instalação e contato.",
+    "mm": [
+      600,
+      400
+    ],
+    "arquivo": "14-fachada-e-sinalizacao/placa-institucional-600x400mm.pdf"
+  },
+  {
+    "fonte": "14-fachada-e-sinalizacao/placa-direcional-300x100mm.svg",
+    "titulo": "Sinalização direcional",
+    "largura": 900,
+    "altura": 300,
+    "status": "arte-base",
+    "uso": "Sinalização direcional",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Editar destino e orientar a seta conforme o local. Confirmar requisitos do ambiente.",
+    "mm": [
+      300,
+      100
+    ],
+    "arquivo": "14-fachada-e-sinalizacao/placa-direcional-300x100mm.pdf"
+  },
+  {
+    "fonte": "09-papelaria/cartao-90x50mm-frente.svg",
+    "titulo": "Cartão | frente",
+    "largura": 900,
+    "altura": 500,
+    "status": "arte-base",
+    "uso": "Cartão | frente",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Formato de corte. Ajustar sangria e papel à gráfica. Inserir dados autorizados no verso.",
+    "mm": [
+      90,
+      50
+    ],
+    "arquivo": "09-papelaria/cartao-90x50mm-frente.pdf"
+  },
+  {
+    "fonte": "09-papelaria/cartao-90x50mm-verso.svg",
+    "titulo": "Cartão | verso",
+    "largura": 900,
+    "altura": 500,
+    "status": "arte-base",
+    "uso": "Cartão | verso",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Formato de corte. Ajustar sangria e papel à gráfica. Inserir dados autorizados no verso.",
+    "mm": [
+      90,
+      50
+    ],
+    "arquivo": "09-papelaria/cartao-90x50mm-verso.pdf"
+  },
+  {
+    "fonte": "09-papelaria/envelope-dl-220x110mm.svg",
+    "titulo": "Envelope DL | frente",
+    "largura": 1100,
+    "altura": 550,
+    "status": "arte-base",
+    "uso": "Envelope DL | frente",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Arte para envelope pronto. Confirmar área imprimível e posição de janela, quando houver.",
+    "mm": [
+      220,
+      110
+    ],
+    "arquivo": "09-papelaria/envelope-dl-220x110mm.pdf"
+  },
+  {
+    "fonte": "09-papelaria/pasta-capa-220x310mm.svg",
+    "titulo": "Pasta A4 | face externa",
+    "largura": 880,
+    "altura": 1240,
+    "status": "arte-base",
+    "uso": "Pasta A4 | face externa",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Aplicar na faca aprovada pelo fornecedor, com o bolso e a lombada definidos à parte.",
+    "mm": [
+      220,
+      310
+    ],
+    "arquivo": "09-papelaria/pasta-capa-220x310mm.pdf"
+  },
+  {
+    "fonte": "17-mockups-e-previas/camiseta-frente.svg",
+    "titulo": "Camiseta · Frente",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/camiseta-frente.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/polo-frente.svg",
+    "titulo": "Polo · Frente",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/polo-frente.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/uniforme-costas.svg",
+    "titulo": "Uniforme técnico · Costas",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/uniforme-costas.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/bone-frente.svg",
+    "titulo": "Boné · Frente",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/bone-frente.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/caneta-perfil.svg",
+    "titulo": "Caneta · Área de gravação",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/caneta-perfil.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/veiculo-lateral.svg",
+    "titulo": "Veículo · Lateral ilustrativa",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/veiculo-lateral.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/fachada-elevacao.svg",
+    "titulo": "Fachada · Elevação ilustrativa",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/fachada-elevacao.png"
+  },
+  {
+    "fonte": "17-mockups-e-previas/placa-venda-contexto.svg",
+    "titulo": "Placa imobiliária · Simulação em imóvel fictício",
+    "largura": 920,
+    "altura": 580,
+    "status": "simulação",
+    "uso": "Prova visual de posicionamento",
+    "fundos": "Fundo incorporado",
+    "observacoes": "Elevação ilustrativa. Usar a arte-base correspondente para finalizar a produção.",
+    "arquivo": "17-mockups-e-previas/placa-venda-contexto.png"
+  }
+]

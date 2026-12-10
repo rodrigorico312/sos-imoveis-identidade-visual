@@ -1,0 +1,79 @@
+[
+  {
+    "source": "16-site-e-sistema/referencia-interface.html",
+    "output": "16-site-e-sistema/previas/desktop-1440.png",
+    "width": 1440,
+    "height": 1040,
+    "fullPage": false
+  },
+  {
+    "source": "16-site-e-sistema/referencia-interface.html",
+    "output": "16-site-e-sistema/previas/celular-390.png",
+    "width": 390,
+    "height": 1030,
+    "fullPage": false
+  },
+  {
+    "source": "10-apresentacoes/apresentacao-institucional.html",
+    "output": "10-apresentacoes/apresentacao-institucional.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "10-apresentacoes/apresentacao-comercial-servicos.html",
+    "output": "10-apresentacoes/apresentacao-comercial-servicos.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "07-imobiliaria/oportunidades/apresentacao-de-oportunidade.html",
+    "output": "07-imobiliaria/oportunidades/apresentacao-de-oportunidade.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "17-mockups-e-previas/recortes-redes.html",
+    "output": "17-mockups-e-previas/recortes-redes.png",
+    "width": 1300,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "09-papelaria/assinatura-email.html",
+    "output": "09-papelaria/assinatura-email-previa.png",
+    "width": 650,
+    "height": 175,
+    "fullPage": false
+  },
+  {
+    "source": "18-manual/arquivo-fonte/manual-identidade-sos-v1.html",
+    "output": "18-manual/manual-identidade-visual-sos-imoveis-v1.pdf",
+    "width": 1168,
+    "height": 820,
+    "fullPage": false
+  },
+  {
+    "source": "18-manual/arquivo-fonte/prancha-resumo-sos.html",
+    "output": "18-manual/prancha-resumo-sos-imoveis.pdf",
+    "width": 1512,
+    "height": 1059,
+    "fullPage": false
+  },
+  {
+    "source": "18-manual/arquivo-fonte/prancha-resumo-sos.html",
+    "output": "18-manual/prancha-resumo-sos-imoveis.png",
+    "width": 1512,
+    "height": 1059,
+    "fullPage": false
+  },
+  {
+    "source": "catalogo-visual.html",
+    "output": "17-mockups-e-previas/catalogo-abertura.png",
+    "width": 1350,
+    "height": 930,
+    "fullPage": false
+  }
+]

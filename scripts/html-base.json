@@ -1,0 +1,51 @@
+[
+  {
+    "source": "16-site-e-sistema/referencia-interface.html",
+    "output": "16-site-e-sistema/previas/desktop-1440.png",
+    "width": 1440,
+    "height": 1040,
+    "fullPage": false
+  },
+  {
+    "source": "16-site-e-sistema/referencia-interface.html",
+    "output": "16-site-e-sistema/previas/celular-390.png",
+    "width": 390,
+    "height": 1030,
+    "fullPage": false
+  },
+  {
+    "source": "10-apresentacoes/apresentacao-institucional.html",
+    "output": "10-apresentacoes/apresentacao-institucional.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "10-apresentacoes/apresentacao-comercial-servicos.html",
+    "output": "10-apresentacoes/apresentacao-comercial-servicos.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "07-imobiliaria/oportunidades/apresentacao-de-oportunidade.html",
+    "output": "07-imobiliaria/oportunidades/apresentacao-de-oportunidade.pdf",
+    "width": 1360,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "17-mockups-e-previas/recortes-redes.html",
+    "output": "17-mockups-e-previas/recortes-redes.png",
+    "width": 1300,
+    "height": 840,
+    "fullPage": false
+  },
+  {
+    "source": "09-papelaria/assinatura-email.html",
+    "output": "09-papelaria/assinatura-email-previa.png",
+    "width": 650,
+    "height": 175,
+    "fullPage": false
+  }
+]

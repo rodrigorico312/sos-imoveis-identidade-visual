@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SOS Imóveis | Referência de interface</title><link rel="icon" href="logos/sos-favicon.svg"><link rel="stylesheet" href="design-tokens.css">
+<style>
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--sos-cal);color:var(--sos-grafite);font-family:var(--sos-font)}
+:focus-visible{outline:3px solid var(--sos-telha);outline-offset:4px}
+.shell{max-width:1328px;padding-inline:var(--sos-margem);margin:auto} img{display:block;max-width:100%}
+header{border-bottom:1px solid var(--sos-areia)} header .shell{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:84px}
+nav ul{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;padding:0;list-style:none;margin:0}
+a{color:inherit} nav a{font-weight:600;text-decoration:none;font-size:15px} nav a:hover{text-decoration:underline} nav .cta{color:var(--sos-telha)}
+header .brand img{width:185px} main{padding-top:38px} .hero{min-height:530px;display:grid;grid-template-columns:1fr 1fr;background:var(--sos-telha);color:#fff}
+.hero .copy{padding:52px;align-self:center} .kicker{font-size:12px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+h1,h2,h3,p,figure{margin:0} h1{font-size:clamp(42px,5.2vw,77px);line-height:.99;letter-spacing:-.06em;margin:24px 0 21px}
+.hero p{color:#fff;max-width:35ch;font-size:18px;line-height:1.5} .hero figure{position:relative;min-height:100%}
+.hero-photo{width:100%;height:100%;object-fit:cover;object-position:66% 50%} figcaption{position:absolute;bottom:0;left:0;padding:8px 12px;background:var(--sos-grafite);color:#fff;font-size:12px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:32px} .button{display:inline-flex;min-height:46px;align-items:center;padding:12px 16px;font-weight:700;text-decoration:none;border:1px solid #fff;color:#fff}
+.button.primary{background:#fff;color:var(--sos-telha)} .button:hover{text-decoration:underline}
+.section{margin:70px 0} h2{font-size:48px;letter-spacing:-.045em;margin-bottom:25px;line-height:1.05} 
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:16px} .service{background:white;scroll-margin:30px;display:flex;flex-direction:column}
+.service figure{position:relative} .service figure img{width:100%;height:157px;object-fit:cover} .service>div{padding:20px;display:grid;gap:13px}
+h3{font-size:22px;line-height:1.08} .service p{line-height:1.5;color:var(--sos-cinza)} .service a{color:var(--sos-telha);font-weight:700;font-size:14px}
+.contact-section{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:36px;background:var(--sos-areia)}
+.form{display:grid;gap:14px} label{font-weight:600} input,select,textarea{width:100%;padding:10px 12px;min-height:42px;font:inherit;background:white;color:inherit;border:1px solid var(--sos-cinza);border-radius:0}
+label span{display:block;margin-bottom:4px} button{background:var(--sos-telha);border:0;color:#fff;font:inherit;font-weight:700;min-height:44px;padding:10px 18px;justify-self:start}
+.form small{color:var(--sos-cinza)} footer{padding:25px 0 34px;border-top:1px solid var(--sos-areia);font-size:14px;color:var(--sos-cinza)}
+@media(max-width:960px){.services{grid-template-columns:1fr 1fr} .hero .copy{padding:32px} header .shell{padding-block:20px;flex-wrap:wrap}}
+@media(max-width:650px){.hero,.contact-section{grid-template-columns:1fr} .hero figure{min-height:255px} .hero-photo{height:255px} .hero .copy{padding:28px 24px 32px} main{padding-top:20px} .section{margin:46px 0} h2{font-size:37px} .services{grid-template-columns:1fr} .contact-section{padding:24px;gap:14px} nav ul{gap:9px 16px}}
+</style></head>
+<body><header><div class="shell"><a class="brand" href="#inicio" aria-label="SOS Imóveis, início"><img src="logos/sos-horizontal-positiva.svg" alt="SOS Imóveis"></a>
+<nav aria-label="Navegação principal"><ul><li><a href="#venda">À venda</a></li><li><a href="#aluguel">Para alugar</a></li><li><a href="#reformas">Reformas</a></li><li><a href="#manutencao">Manutenção</a></li><li><a class="cta" href="#contato">Contato</a></li></ul></nav></div></header>
+<main id="inicio" class="shell"><section class="hero" aria-label="SOS Imóveis">
+<div class="copy"><p class="kicker">SOS Imóveis em Barcarena / PA</p><h1>Venda e aluguel<br>de imóveis</h1><p>Conheça também a frente de reformas e manutenção da SOS Imóveis.</p>
+<div class="actions"><a class="button primary" href="#venda">Imóveis à venda</a><a class="button" href="#aluguel">Imóveis para alugar</a></div></div>
+<figure><img class="hero-photo" src="../00-briefing-e-referencias/fotografias-ilustrativas/imovel-simulacao.jpg" alt="Casa fictícia com entrada sombreada"><figcaption>Imagem ilustrativa</figcaption></figure></section>
+<section class="section" aria-labelledby="escolha"><h2 id="escolha">Como podemos ajudar?</h2><div class="services"><article id="venda" class="service"><figure><img class="" src="../00-briefing-e-referencias/fotografias-ilustrativas/imovel-simulacao.jpg" alt="Imagem ilustrativa representando a frente Venda"><figcaption>Imagem ilustrativa</figcaption></figure><div><img src="icones/imobiliaria.svg" alt="" width="24" height="24"><h3>Imóveis à venda</h3><p>Veja quais dados entram em cada ficha de venda.</p><a href="#contato">Solicite informações <span aria-hidden="true">↗</span></a></div></article><article id="aluguel" class="service"><figure><img class="" src="../00-briefing-e-referencias/fotografias-ilustrativas/imovel-simulacao.jpg" alt="Imagem ilustrativa representando a frente Aluguel"><figcaption>Imagem ilustrativa</figcaption></figure><div><img src="icones/imobiliaria.svg" alt="" width="24" height="24"><h3>Imóveis para alugar</h3><p>Confira tipo, localização, preço e condições de locação.</p><a href="#contato">Solicite informações <span aria-hidden="true">↗</span></a></div></article><article id="reformas" class="service"><figure><img class="" src="../00-briefing-e-referencias/fotografias-ilustrativas/reforma-simulacao.jpg" alt="Imagem ilustrativa representando a frente Reformas"><figcaption>Imagem ilustrativa</figcaption></figure><div><img src="icones/reformas.svg" alt="" width="24" height="24"><h3>Reformas</h3><p>Pintura, alvenaria, acabamentos e adequações no imóvel.</p><a href="#contato">Solicite um orçamento <span aria-hidden="true">↗</span></a></div></article><article id="manutencao" class="service"><figure><img class="" src="../00-briefing-e-referencias/fotografias-ilustrativas/manutencao-simulacao.jpg" alt="Imagem ilustrativa representando a frente Manutenção"><figcaption>Imagem ilustrativa</figcaption></figure><div><img src="icones/manutencao.svg" alt="" width="24" height="24"><h3>Manutenção</h3><p>Pequenos reparos, elétrica e hidráulica conforme o serviço.</p><a href="#contato">Solicite um orçamento <span aria-hidden="true">↗</span></a></div></article></div></section>
+<section class="section contact-section" id="contato">
+<div><h2>Fale com a SOS</h2><p>Escolha o assunto e descreva o que você procura.</p></div>
+<form class="form" aria-label="Demonstração do formulário"><label><span>Assunto</span><select name="assunto"><option>Venda de imóvel</option><option>Aluguel de imóvel</option><option>Reforma</option><option>Manutenção</option></select></label><label><span>Nome</span><input placeholder="Seu nome"></label>
+<label><span>Mensagem</span><textarea placeholder="Conte o que você procura" rows="3"></textarea></label><button type="button" disabled>Enviar solicitação</button><small>Formulário ilustrativo sem envio.</small></form>
+</section></main><footer><div class="shell">SOS Imóveis em Barcarena / PA · Referência visual local · Proposta 1.0</div></footer></body></html>

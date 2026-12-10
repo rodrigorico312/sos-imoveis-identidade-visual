@@ -1,0 +1,19 @@
+{
+  "ferramenta": "ImageGen integrado",
+  "uso": "Fotografia ilustrativa para demonstração interna",
+  "prompts": [
+    {
+      "arquivo": "imovel-simulacao.jpg",
+      "prompt": "Use case: photorealistic-natural. Create one wide landscape architectural photograph for the illustrative brand manual of a property, renovation and maintenance business in Barcarena, Pará. Show a fictional, modest and thoughtfully maintained single-story Brazilian tropical home in the afternoon: warm off-white masonry, deep shaded entrance recessed within rectangular straight clean architectural frames, muted wine-red painted door set back in shadow, simple black window louvers, concrete walk, a little authentic dense tropical greenery. The house is approachable and real-looking, not glossy or luxurious. The entrance and doorway should be on the right half, key building shape reads in a center and right side crop, shot in front three-quarter view from ground level. Thoughtful architectural editorial photography, diffused sunlight, subtle warm shadow, material texture, straight verticals, rich contrast without heavy filters. No people, no logos, no text, no signage, no watermarks. A fictional property illustration, not documentary."
+    },
+    {
+      "arquivo": "reforma-simulacao.jpg",
+      "prompt": "Use case: photorealistic-natural. One landscape close editorial photograph of an anonymous skilled worker's hands in a neutral clean workshirt, neatly applying a light warm cream coat of paint using a small roller beside an unfinished rectangular doorway in a modest Brazilian masonry interior under repair. Warm diffused daylight entering through the doorway, simple pale plaster, honest material texture, corner detailing, muted brick-red accent far in the background, no mess beyond the task. The hands and roller are on the right side with clear focus, no face, high-end architectural reportage feel, no text, no signage, no logos, no watermarks. Entirely fictional illustrative demonstration."
+    },
+    {
+      "arquivo": "manutencao-simulacao.jpg",
+      "prompt": "Use case: photorealistic-natural. One landscape close editorial architectural maintenance photograph: an anonymous gloved hand tightening a small faucet fitting with a wrench, in a plain well-kept residential utility space in Brazil. The fitting and tool are recognizably in focus in the central-right area, neutral limestone ceramic, brushed steel, charcoal shirt cuff, broad natural indirect light, restrained warm-toned editorial color and uncluttered composition. Show a plausible safe action with hands only, no faces. No text, no watermark, no logo, no false documentation. Fictional illustration for a brand manual."
+    }
+  ]
+}
+

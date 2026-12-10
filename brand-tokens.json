@@ -1,0 +1,185 @@
+{
+  "nome": "SOS Imóveis",
+  "versao": "1.0",
+  "estado_criativo": "proposta",
+  "descritor_proposto": "Imobiliária • Reformas • Manutenção",
+  "cores": {
+    "telha": {
+      "hex": "#A42537",
+      "rgb": [
+        164,
+        37,
+        55
+      ],
+      "funcao": "Símbolo, destaque e fundos de marca"
+    },
+    "grafite": {
+      "hex": "#211F1E",
+      "rgb": [
+        33,
+        31,
+        30
+      ],
+      "funcao": "Texto principal, fundo escuro"
+    },
+    "cal": {
+      "hex": "#F6F1E9",
+      "rgb": [
+        246,
+        241,
+        233
+      ],
+      "funcao": "Fundo editorial claro"
+    },
+    "areia": {
+      "hex": "#E6DBCE",
+      "rgb": [
+        230,
+        219,
+        206
+      ],
+      "funcao": "Apoio, linhas e superfícies"
+    },
+    "cinza": {
+      "hex": "#57504A",
+      "rgb": [
+        87,
+        80,
+        74
+      ],
+      "funcao": "Texto secundário sobre fundo claro"
+    },
+    "branco": {
+      "hex": "#FFFFFF",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "funcao": "Papel e negativo"
+    },
+    "preto": {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "funcao": "Produção em uma tinta"
+    }
+  },
+  "contraste_srgb": [
+    {
+      "texto": "grafite",
+      "fundo": "cal",
+      "razao": 14.6
+    },
+    {
+      "texto": "telha",
+      "fundo": "cal",
+      "razao": 6.44
+    },
+    {
+      "texto": "branco",
+      "fundo": "telha",
+      "razao": 7.25
+    },
+    {
+      "texto": "branco",
+      "fundo": "grafite",
+      "razao": 16.41
+    },
+    {
+      "texto": "cinza",
+      "fundo": "cal",
+      "razao": 7.04
+    },
+    {
+      "texto": "telha",
+      "fundo": "areia",
+      "razao": 5.31
+    },
+    {
+      "texto": "telha",
+      "fundo": "grafite",
+      "razao": 2.27
+    }
+  ],
+  "tipografia": {
+    "principal": "Instrument Sans",
+    "pesos_css": [
+      400,
+      500,
+      600,
+      700
+    ],
+    "office": "Arial",
+    "entrelinha_corpo": 1.5
+  },
+  "composicao": {
+    "unidade_protecao": "20/82 da altura do símbolo na assinatura",
+    "grade_web_px": 8,
+    "margem_web_px": {
+      "celular": 24,
+      "desktop": 64
+    },
+    "largura_conteudo_web_px": 1200,
+    "margem_feed_px": 68,
+    "story_area_essencial_px": [
+      72,
+      269,
+      1008,
+      1248
+    ]
+  },
+  "variantes": {
+    "principal": {
+      "vista": [
+        234,
+        82
+      ],
+      "min_largura_px": 120,
+      "min_largura_mm_preliminar": 30
+    },
+    "horizontal": {
+      "vista": [
+        279,
+        49
+      ],
+      "min_largura_px": 152,
+      "min_largura_mm_preliminar": 38
+    },
+    "vertical": {
+      "vista": [
+        140,
+        177
+      ],
+      "min_largura_px": 100,
+      "min_largura_mm_preliminar": 25
+    },
+    "logotipo": {
+      "vista": [
+        211,
+        34
+      ],
+      "min_largura_px": 108,
+      "min_largura_mm_preliminar": 27
+    },
+    "simbolo": {
+      "vista": [
+        84,
+        82
+      ],
+      "min_largura_px": 20,
+      "min_largura_mm_preliminar": 7
+    },
+    "com-descritor": {
+      "vista": [
+        234,
+        106
+      ],
+      "min_largura_px": 320,
+      "min_largura_mm_preliminar": 80
+    }
+  }
+}

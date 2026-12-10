@@ -1,0 +1,127 @@
+{
+  "svg": 100,
+  "svg_marca": 25,
+  "pdf": 53,
+  "raster": 125,
+  "marcas_dimensoes": {
+    "sos-imoveis-mestre-com-descritor.svg": [
+      234,
+      106
+    ],
+    "sos-imoveis-mestre-v1.svg": [
+      234,
+      82
+    ],
+    "sos-avatar.svg": [
+      256,
+      256
+    ],
+    "sos-com-descritor-mono.svg": [
+      234,
+      106
+    ],
+    "sos-com-descritor-negativa.svg": [
+      234,
+      106
+    ],
+    "sos-com-descritor-positiva.svg": [
+      234,
+      106
+    ],
+    "sos-favicon.svg": [
+      256,
+      256
+    ],
+    "sos-horizontal-mono.svg": [
+      279,
+      49
+    ],
+    "sos-horizontal-negativa.svg": [
+      279,
+      49
+    ],
+    "sos-horizontal-positiva.svg": [
+      279,
+      49
+    ],
+    "sos-logotipo-mono.svg": [
+      211,
+      34
+    ],
+    "sos-logotipo-negativa.svg": [
+      211,
+      34
+    ],
+    "sos-logotipo-positiva.svg": [
+      211,
+      34
+    ],
+    "sos-marca-dagua.svg": [
+      84,
+      82
+    ],
+    "sos-principal-mono.svg": [
+      234,
+      82
+    ],
+    "sos-principal-negativa.svg": [
+      234,
+      82
+    ],
+    "sos-principal-positiva.svg": [
+      234,
+      82
+    ],
+    "sos-reduzida.svg": [
+      84,
+      82
+    ],
+    "sos-simbolo-mono.svg": [
+      84,
+      82
+    ],
+    "sos-simbolo-negativa.svg": [
+      84,
+      82
+    ],
+    "sos-simbolo-positiva.svg": [
+      84,
+      82
+    ],
+    "sos-simbolo-telha.svg": [
+      84,
+      82
+    ],
+    "sos-vertical-mono.svg": [
+      140,
+      177
+    ],
+    "sos-vertical-negativa.svg": [
+      140,
+      177
+    ],
+    "sos-vertical-positiva.svg": [
+      140,
+      177
+    ]
+  },
+  "html": 9,
+  "contraste": {
+    "grafite/cal": 14.6,
+    "telha/cal": 6.44,
+    "branco/telha": 7.25,
+    "branco/grafite": 16.41,
+    "cinza/cal": 7.04,
+    "telha/areia": 5.31
+  },
+  "docx": 9,
+  "render-artes.json": 47,
+  "render-manual.json": 11,
+  "capa_fb_bytes": 20805,
+  "artes": 47,
+  "manual_paginas": 30,
+  "word_paginas": 9,
+  "apresentacoes_paginas": 12,
+  "fisicos_paginas": 16,
+  "problemas": []
+}
